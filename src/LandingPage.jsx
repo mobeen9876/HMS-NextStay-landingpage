@@ -342,7 +342,7 @@ const LandingPage = () => {
           </div>
           <div className="nx-footer__bottom">
             <span>© {new Date().getFullYear()} MANSIVO. All rights reserved.</span>
-            <span>Hotel Management System</span>
+            <span>Hotel Management Systemsssssssssssssssssssssssss</span>
           </div>
         </div>
       </footer>
